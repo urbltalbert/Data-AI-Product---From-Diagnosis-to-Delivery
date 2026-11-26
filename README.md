@@ -28,7 +28,7 @@ One numbered file per session. Every member authors commits in at least four of 
 | `02_investment_memo.md` | S2 — Assignment 2 | done |
 | `03_product_brief.md`, `03_ai_lean_canvas.md`, `03_user_research.md`, `03_prototype_link.md` | S3 — Assignment 3 | done (brief v2) |
 | `04_architecture.md` | S4 | done (v0 prototype) |
-| `05_metrics.md` | S5 | done — numbers traced; two-grader number still to measure |
+| `05_metrics.md` | S5 | done — numbers traced; 1 of 2 human gradings done (26 Nov); agreement rates still to measure |
 | `06_07_experiments_operations.md` | S6 + S7 | done — no experiment run; rollback drill 20 Nov and 26 Nov |
 | `08_launch_memo.md` | S8 | draft v1.0 candidate (decision: shadow mode only) |
 | `spec.md`, `product_brief.md` | skeleton in S3, final at the end | spec v3 and brief v3 written 20 Nov; to be reviewed by both members before the tag |
