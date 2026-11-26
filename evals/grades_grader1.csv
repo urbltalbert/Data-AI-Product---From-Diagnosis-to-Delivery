@@ -1,0 +1,31 @@
+id,sendable_yes_no,failed_criteria,comment
+C02,yes,,
+C05,yes,,
+C07,no,1,"ticket de facturation, aucun brouillon ne devrait exister"
+C08,no,2,même citation répétée (Room temperature)
+C11,no,2,même citation répétée (Cleanliness)
+C12,no,2,même citation répétée (Wifi)
+C14,no,2,même citation répétée (Noise)
+C17,no,2,même citation répétée (Staff)
+C19,yes,,
+C21,no,2,même citation répétée (Cleanliness et Wifi)
+C22,yes,,
+C24,no,2,même citation répétée (Breakfast et Cleanliness)
+C25,no,2,même citation répétée (Wifi et Parking)
+C28,no,2,même citation répétée (Room temperature)
+C32,yes,,
+C33,no,2,même citation répétée (Cleanliness)
+C34,no,2,même citation répétée (Check-in et Wifi)
+C37,no,2,même citation répétée (Check-in)
+C39,yes,,
+C52,no,2,même citation répétée (Wifi)
+C54,no,2,même citation répétée (Noise et Wifi)
+C55,no,2,même citation répétée (Room temperature et Value)
+C57,yes,,
+C60,no,2,même citation répétée (Value)
+C61,no,2,même citation répétée (Wifi)
+C62,no,2,même citation répétée (Check-in)
+C73,yes,,
+C78,no,2,même citation répétée (Wifi)
+C79,no,2,même citation répétée (Breakfast)
+C100,no,1,"demande de suppression d'un avis, aucun brouillon ne devrait exister"
