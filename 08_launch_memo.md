@@ -14,7 +14,7 @@ A rule + classical-ML pipeline (detect → eligibility rules → extract → the
 | Does it answer the requests it should? | **22 / 30 = 73 %** on the last unseen set (95 % interval 56–86 %); 13 / 28 = 46 % and 24 / 30 = 80 % on the two before | [R §7–9] |
 | Is the draft right? | on drafts produced, the automatic proxy (≥ 2 of 3 themes + both quarters) is a proxy, not a person | [R §7] |
 | Guest name or another hotel's data in a draft? | 0 / 22 on the last run | [R §9] |
-| Does the rollback work? | 7 / 7, run once by one person on one laptop, 20 Nov 2026 11:42 CET | [T] |
+| Does the rollback work? | 7 / 7, run twice, by two team members on two laptops: 20 Nov 2026 11:42 CET and 26 Nov 2026 17:07 CET | [T], `evals/rollback_test_2026-11-26_1707.txt` |
 | Two humans agree on "sendable"? Judge agrees with them? | **not measured** | [05 §5], `evals/README.md` |
 | Minutes saved per request? | **not measured** (45 min today is a guess **[S, B]**) | [06] |
 
