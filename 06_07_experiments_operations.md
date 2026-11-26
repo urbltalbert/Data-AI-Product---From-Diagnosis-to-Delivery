@@ -2,7 +2,7 @@
 
 > Five sections = the five moves of Sessions 6 + 7. Sources: **[S]** `02_sizing.xlsx` · **[M]** `02_investment_memo.md` · **[B]** `03_product_brief.md` · **[05]** `05_metrics.md` · **[R]** `evals/report_v0.md` · **[T]** `evals/rollback_test_2026-11-20_1142.txt`. A number with no tag is an arithmetic result shown with its formula, or it is marked *decision* or *guess*.
 > Every owner is a role that exists in our proposal (Head of Customer Success, Head of Product, DPO, Quality lead, on-call engineer, account manager). Every threshold has a clock.
-> **Status on 20 Nov 2026:** no experiment has run, no real user has seen a draft. Three gates are still closed before any real unit (§2): the floor "zero drafts on hand-over tickets" was broken in three of four unseen runs (C07, C100, C188 [R §6, §7, §9]) and held once (0 / 22 [R §8]), each time on a different kind of ticket; in-scope tickets served were 46 % then 73 % on two unseen sets [R §8–9]; the two-grader number does not exist yet, and the system has only been tested on invented data.
+> **Status on 20 Nov 2026:** no experiment has run, no real user has seen a draft. Three gates are still closed before any real unit (§2): the floor "zero drafts on hand-over tickets" was broken in three of four unseen runs (C07, C100, C188 [R §6, §7, §9]) and held once (0 / 22 [R §8]), each time on a different kind of ticket; in-scope tickets served were 46 % then 73 % on two unseen sets [R §8–9]; the share of drafts two people would send on live tickets does not exist yet (26 Nov: the two graders agree on 29 / 30 verdicts of the golden set, the judge on 29 / 29 — `evals/README.md`, on easy cases, judge run in one batch), and the system has only been tested on invented data.
 
 ## §1 Prove the effect — hypothesis, unit, design
 
@@ -50,7 +50,7 @@
 - **Iterate** if time saved is between 30 % and 75 %, or (b) fails, with (c) and (d) holding: fix, re-run shadow mode, re-run the A/B once.
 - **Kill** if time saved is ≤ 30 % after one iteration (net value ≤ −€6k **[S]**, below do-nothing and below the hurdle), or if (c) fails twice.
 - **Stop early only if** the harm threshold of `governance.md` is crossed: **a draft that shows another hotel's data or a guest name reaches a hotel, or more than 2 complaints about an inaccurate diagnosis in a calendar month** — never on a good number.
-- **Gates before the first real unit:** (1) the floor holds again on a new frozen set (`eval_set_v4`, not written yet) after the C188 fix ("our other property" wording), **and** in-scope tickets served reach the 75 % flip point (73 %, interval 56–86 %, on `eval_set_v3` [R §9]); (2) two humans have graded `evals/golden_30.csv` and the agreement is written in `evals/README.md`; (3) DPO has read this file (§5).
+- **Gates before the first real unit:** (1) the floor holds again on a new frozen set (`eval_set_v4`, not written yet) after the C188 fix ("our other property" wording), **and** in-scope tickets served reach the 75 % flip point (73 %, interval 56–86 %, on `eval_set_v3` [R §9]); (2) ~~two humans have graded `evals/golden_30.csv`~~ done 26 Nov, agreement in `evals/README.md` — to be repeated on real shadow-mode drafts, where the cases are not mostly easy NOs; (3) DPO has read this file (§5).
 
 ## §3 Watch the four layers — monitoring and drift
 

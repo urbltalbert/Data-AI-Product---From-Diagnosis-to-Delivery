@@ -43,7 +43,7 @@ draft  : {text, quarters{current, previous}, themes[{name, count_current, count_
 ## done_criteria
 - on a frozen set of unseen cases, >= 75 % of in-scope requests get a draft that two graders mark as sendable after minor edits
 - **zero drafts on hand-over tickets, zero guest names, zero other-hotel data** (any miss blocks the release)
-- **Status 20 Nov 2026: not met.** Proxy on unseen cases 22 / 30 = 73 % served (report §9; 46 % on the set before); floor broken in 3 of 4 unseen runs (C07, C100, C188) and held 0 / 22 once; two-grader share not measured.
+- **Status 20 Nov 2026: not met.** Proxy on unseen cases 22 / 30 = 73 % served (report §9; 46 % on the set before); floor broken in 3 of 4 unseen runs (C07, C100, C188) and held 0 / 22 once; two graders agree on 29 / 30 verdicts of the golden set (kappa 0.92) and the judge agrees with them on 29 / 29 (`evals/README.md`, 26 Nov), but the *share of in-scope drafts that two people would send* on a frozen eval-set is **not measured**: the golden set is made of drafts chosen to include bad ones.
 
 ## out_of_scope
 D. auto-send to the hotel · E. self-serve portal for hotels · F. operational recommendations · G. public replies to reviews · H. benchmark against local peers · non-English reviews.

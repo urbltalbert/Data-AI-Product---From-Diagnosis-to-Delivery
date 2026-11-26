@@ -15,14 +15,14 @@ A rule + classical-ML pipeline (detect → eligibility rules → extract → the
 | Is the draft right? | on drafts produced, the automatic proxy (≥ 2 of 3 themes + both quarters) is a proxy, not a person | [R §7] |
 | Guest name or another hotel's data in a draft? | 0 / 22 on the last run | [R §9] |
 | Does the rollback work? | 7 / 7, run twice, by two team members on two laptops: 20 Nov 2026 11:42 CET and 26 Nov 2026 17:07 CET | [T], `evals/rollback_test_2026-11-26_1707.txt` |
-| Two humans agree on "sendable"? Judge agrees with them? | **not measured** | [05 §5], `evals/README.md` |
+| Two humans agree on "sendable"? Judge agrees with them? | **Measured 26 Nov on 30 frozen drafts:** humans 97 % (29 / 30, kappa 0.92); judge 100 % (29 / 29) with the rows where both agree. Caveats: mostly easy NOs (21 of 30 are NO for both), agreement on the verdict not on the failing criterion (identical in 5 of 21), judge run in one batch | [05 §5], `evals/README.md` |
 | Minutes saved per request? | **not measured** (45 min today is a guess **[S, B]**) | [06] |
 
 **Honest reading:** we found a safety hole, closed it, and measured on cases we had not seen, twice. Each fix closed one family of misses and the next unseen set opened another: after the first fix the system was safe but served 46 % of in-scope tickets; after the second round of changes it serves 73 % (interval 56–86 %, around the 75 % criterion) but a ticket about "our other property in Lyon" got a draft. A measurement on 20–30 cases cannot tell us the floor is solid.
 
 ## Why not launch to Claire now
 1. **The floor was broken three times in four unseen runs** (an invoice ticket, a "remove this review" ticket, a ticket about another property) and held once. Hand-written rules and a small classifier do not close it; the fixes are patches on the cases we saw.
-2. **The number that decides does not exist:** two graders, human-judge agreement and minutes per request are all unmeasured.
+2. **The number that decides does not exist:** the agreement of two graders and a judge was measured on 30 frozen drafts (97 % and 100 %), but those are mostly easy NOs; the share of *live* drafts two people would send, and the minutes per request, are unmeasured.
 3. **The test data is ours.** Labels come from the generator that wrote the reviews; real reviews will be harder.
 4. **Recall is 46–73 % on two unseen sets**, around or below the 75 % criterion **[B §7]**, with intervals of ±15 points.
 
@@ -32,7 +32,7 @@ It is the only step that produces the missing numbers (hand-over floor and two-g
 ## Conditions to move from shadow mode to the A/B (the gates of [06 §2])
 1. The floor holds on a **new frozen set** (`eval_set_v4`, to write, after a rule for "other / sister property" wording) and on the first real shadow tickets: zero drafts on hand-over tickets.
 2. Served share of in-scope tickets is **at least 75 % with an interval that does not cross below it** (73 %, 56–86 % today): more varied labelled tickets with consent, or an LLM classifier behind the same rules; an LLM drafter would need its own run.
-3. Two humans have graded `evals/golden_30.csv`, the agreement is in `evals/README.md`, and the judge agreement is known.
+3. Two humans re-grade a sample of **real shadow-mode drafts** (the golden set of 30 is done: 97 % between graders, 100 % judge vs consensus, `evals/README.md`; it holds mostly easy NOs, so it does not settle borderline drafts) and the judge is re-run **one case at a time**.
 4. The DPO has read [06] and the data-handling line of `governance.md`.
 5. The rollback drill is re-run by a **second** person (the Head of CS role), not by the author.
 

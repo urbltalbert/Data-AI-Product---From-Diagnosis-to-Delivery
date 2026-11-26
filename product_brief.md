@@ -47,7 +47,7 @@ Production: hotel guest reviews. Eval data is **invented** — 200 hotels, 35,71
 - Automatic proxy on unseen cases: **22 / 30 = 73 %** in scope served (56–86 %) **[R §9]**; 13 / 28 = 46 % and 24 / 30 = 80 % on the two sets before **[R §7–8]**.
 - Drafts on hand-over tickets: broken in three of four unseen runs (C07, C100, C188), **1 / 20** on the last **[R §6–9]**.
 - Names and other-hotel data: 0 / 22 **[R §9]**.
-- Two-grader share: **not measured** — the grading guide, the golden set of 30 and the judge prompt exist (`evals/`), nobody has graded yet.
+- Two-grader agreement, measured 26 Nov on a golden set of 30 drafts: **97 % between the two graders (kappa 0.92), 100 % judge vs their consensus** **[`evals/README.md`]**. On that set 8–9 of 30 drafts are judged sendable by the humans; the set is built with many bad drafts, so this is **not** the share of in-scope tickets that would be sendable. That share, on live tickets, is still **not measured**.
 
 75 % is the handling-time flip point of the sizing **[S]**; the live minutes are measured in the A/B **[06]**.
 
