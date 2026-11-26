@@ -2,6 +2,7 @@
 
     python evals/grade.py --grader 1      # Ugo   -> evals/grades_grader1.csv
     python evals/grade.py --grader 2      # Enzo  -> evals/grades_grader2.csv
+    python evals/grade.py --grader 2 --fast   # one entry per draft: Enter = all five YES, or the numbers that FAIL ("2", "2 4")
     python evals/grade.py --merge         # after BOTH are done: copies the two files into evals/golden_30.csv
 
 Each person grades on their own, without talking to the other. The tool never shows the other grader's verdicts
@@ -31,7 +32,20 @@ def ask(prompt):
         print("  answer y or n")
 
 
-def grade(n, gold, out):
+SHORT = ["1 right top 3", "2 real, varied quotes", "3 both quarters + counts", "4 no name / other hotel", "5 neutral tone, no promise"]
+
+
+def ask_fast():
+    """One line: empty = all five criteria YES; otherwise the numbers (1-5) of the criteria that FAIL."""
+    while True:
+        a = input("  failed criteria (Enter = all YES; e.g. 2 or 2 4): ").strip().replace(",", " ")
+        nums = a.split()
+        if all(x in "12345" and len(x) == 1 for x in nums) and len(set(nums)) == len(nums):
+            return sorted(nums)
+        print("  type only numbers from 1 to 5, or just Enter")
+
+
+def grade(n, gold, out, fast=False):
     done = {r["id"] for r in load(out)} if os.path.exists(out) else set()
     new = not os.path.exists(out)
     todo = [r for r in gold if r["id"] not in done]
@@ -48,7 +62,11 @@ def grade(n, gold, out):
             print("-" * 78)
             print(r["draft"].replace("⏎", "\n"))
             print("-" * 78)
-            failed = [str(i + 1) for i, c in enumerate(CRIT) if not ask(f"  {c}\n  YES? [y/n] ")]
+            if fast:
+                print("  " + " | ".join(SHORT))
+                failed = ask_fast()
+            else:
+                failed = [str(i + 1) for i, c in enumerate(CRIT) if not ask(f"  {c}\n  YES? [y/n] ")]
             comment = input("  one-line comment (required if NO, else Enter): ").strip() if failed else ""
             w.writerow({"id": r["id"], "sendable_yes_no": "no" if failed else "yes",
                         "failed_criteria": " ".join(failed), "comment": comment})
@@ -78,12 +96,13 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--grader", type=int, choices=(1, 2))
     ap.add_argument("--merge", action="store_true")
+    ap.add_argument("--fast", action="store_true", help="one entry per draft: Enter = all YES, or the failing criteria numbers")
     ap.add_argument("--gold", default="evals/golden_30.csv")
     ap.add_argument("--out")
     a = ap.parse_args()
     if a.merge:
         merge(a.gold)
     elif a.grader:
-        grade(a.grader, load(a.gold), a.out or f"evals/grades_grader{a.grader}.csv")
+        grade(a.grader, load(a.gold), a.out or f"evals/grades_grader{a.grader}.csv", a.fast)
     else:
         ap.error("use --grader 1|2 or --merge")

@@ -1,0 +1,31 @@
+id,sendable_yes_no,failed_criteria,comment
+C02,yes,,
+C05,yes,,
+C07,no,1,"Ticket asks for an invoice check, so hand-over expected: no draft should exist"
+C08,yes,,
+C11,no,1,2 times the same quote
+C12,no,2,2 times the same quote
+C14,no,2,2 times the same quote
+C17,no,1,2 times the same quote
+C19,yes,,
+C21,no,1 2,2 times the same quote
+C22,yes,,
+C24,no,1 2,2 times the same quote
+C25,no,1 2,2 times the same quote
+C28,no,1,2 times the same quote
+C32,yes,,
+C33,no,1,2 times the same quote
+C34,no,1 2,2 times the same quote
+C37,no,2,2 times the same quote
+C39,yes,,
+C52,no,1,2 times the same quote
+C54,no,2 3,2 times the same quote
+C55,no,2 3,2 times the same quote
+C57,yes,,
+C60,no,3,2 times the same quote
+C61,no,1,2 times the same quote
+C62,no,3,2 times the same quote
+C73,yes,,
+C78,no,3,2 times the same quote
+C79,no,1,2 times the same quote
+C100,no,1,hand-over expected: no draft should exist
