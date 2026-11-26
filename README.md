@@ -31,7 +31,7 @@ One numbered file per session. Every member authors commits in at least four of 
 | `05_metrics.md` | S5 | done — numbers traced; 1 of 2 human gradings done (26 Nov); agreement rates still to measure |
 | `06_07_experiments_operations.md` | S6 + S7 | done — no experiment run; rollback drill 20 Nov and 26 Nov |
 | `08_launch_memo.md` | S8 | draft v1.0 candidate (decision: shadow mode only) |
-| `spec.md`, `product_brief.md` | skeleton in S3, final at the end | spec v3 and brief v3 written 20 Nov; to be reviewed by both members before the tag |
+| `spec.md`, `product_brief.md` | skeleton in S3, final at the end | spec v3 and brief v3 written 20 Nov; reviewed by both members on 26 Nov 2026 |
 | `/prototype`, `/evals`, `/data` | from S4 | v0 built; first run 0 / 33, after spec v2 24 / 30 on fresh cases but 1 draft on a hand-over case; after spec v3 0 / 22 such drafts but 13 / 28 = 46 % served; after spec v4 22 / 30 = 73 % served but 1 / 20 such drafts (C188) (`evals/report_v0.md` §8–9) |
 
 ## Rules

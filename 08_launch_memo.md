@@ -55,7 +55,7 @@ Then: A/B on **15 vs 15 account managers**, 4 weeks plus a 2-week tail, read at 
 ## Known limits of this memo
 - Every in-scope number is on synthetic data and on **one** run per set; 28 in-scope cases give ±17 points.
 - All 200 cases are now development data; the next measurement needs a new frozen set.
-- C21–C200 labels were drafted with an AI assistant before the runs and **still need review by both team members**.
+- C21–C200 labels were drafted with an AI assistant before the runs; both team members reviewed them on **26 Nov 2026, after the runs**. The order of the commits shows the labels preceded the runs; the review does not change that.
 - The base-case hand-over and error rates are guesses of the sizing **[S]**.
 - Mixed tickets (rating drop + account question) are handed over today; whether a person should receive a draft anyway is a Head of CS decision.
 

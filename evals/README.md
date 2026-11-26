@@ -48,7 +48,7 @@ A draft is **SENDABLE** only if all five criteria are YES. "Minor edits" = at mo
 - **The agreement is on the final verdict only.** On the 21 rows where both humans say NO, the failing criterion numbers are identical in only **5** rows (at least one in common in 11). The graders agree that the draft is not sendable, not on why; the "why" was not measured as an agreement. Grader 2 used the fast mode of `grade.py` (one entry per draft), so the criterion numbers were typed in one go.
 - **Most of the 30 are easy NOs.** 21 of the 30 rows are NO for both humans, and in most of them the repeated quote or the hand-over row makes the NO obvious (20 of the 30 drafts repeat a quote, 2 are hand-over rows). Only 8–9 rows are YES. The borderline cases (a masked name, tone) are barely tested; a 97 % agreement on this set does not show that the guideline settles hard cases.
 - **The judge graded the 30 in one batch**, not one case at a time as step 2 says (Claude, in an AI-assistant session; see `05_metrics.md` §5). Its verdicts may influence each other inside one context. The judge also saw the same guideline the humans did.
-- **Independence of grader 1 is not established by these files.** Whether grader 1's verdicts were typed by hand is stated by the person concerned, not by the data; the team has not verified it independently. Read the rates as: *two verdict files and one judge file agree*, on 30 rows.
+- **Independence of the graders is declared, not proven by the files.** The team states that both graders graded their 30 drafts by hand, alone, before seeing the other's verdicts; a CSV cannot show who typed it. Grader 2 used the fast mode of `grade.py`.
 - 30 rows give a wide interval (above). Do not read 97 % vs 100 % as a difference.
 
 ## Honest limits
